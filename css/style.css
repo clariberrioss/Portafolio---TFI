@@ -1,0 +1,132 @@
+
+body {
+    background-image: url("../img/cute.png");
+    background-repeat: repeat;   
+    background-size: 120px 120px; 
+}
+
+#portafolio, #contacto {
+    background-image: url("../img/segundaseccion.jpg");
+    background-repeat: repeat;   
+    background-size: 120px 120px; 
+}
+
+header .navbar, navbar-nav {
+    background-color: #5c243e;
+    font-weight: 600;
+}
+
+#sobre-mi .btn {
+    border-color:#5c243e;
+    color:#5c243e;
+}
+
+.enviar, #portafolio .btn {
+    background-color: #5c243e;
+    border-color:#5c243e;
+    color:aliceblue;
+}
+
+.avatar {
+    width: 200px;
+    height: auto;
+    object-fit: cover; /* para que no se deforme */
+    border-radius: 50%;     
+    border: 4px solid #a3798d;
+}
+
+.line {
+    width: 100px;
+    background-color: #5c2424;
+    height: 2px;
+}
+
+i, #sobre-mi h2, #skills h2{
+    color: #5c2424; 
+}
+
+footer i {
+    color: #f1e1ec;
+}
+
+.p-12 {
+    padding: 6rem;
+}
+
+h1 {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: #5a1a1a; 
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.subtitulo {
+    font-family: 'Caveat', serif;
+    font-size: 1.5rem;
+    color: #5a1a1a;
+    font-weight: 500;
+}
+
+h2 {
+    font-size: 3rem;
+    font-weight: 660;
+}
+
+#portafolio .line, #contacto .line {
+    background-color: black ;
+}
+#portafolio i, #contacto i {
+    color: black;
+}
+
+.form-card {
+    background-color: #fdf3ea;
+    border: 2px solid #561435;
+    border-radius: 16px;
+    box-shadow: 8px 8px 0 #25030b8c;
+    padding: 30px;
+    margin: 30px 0 50px;
+}
+
+.card:hover {
+    box-shadow: 8px 8px 0 #25030b8c;
+}
+
+footer {
+    background-color: #5c243e;
+    color: azure;
+}
+
+footer h3 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.skill-card {
+    border-color: px solid #5c243e;
+    background-color: #fdf3ea;
+}
+
+.skill-card .card-header,
+.skill-card .card-footer {
+    color: #460a28 !important;
+    font-weight: bold;
+}
+
+.skill-card .card-text {
+    color: #460a28;
+}
+
+@media (max-width: 800px) {
+    .card-skill {
+        display: flex;
+        flex-direction: column;      /* en fila */
+        justify-content: center;
+        gap: 24px;
+    }
+
+    .skill-card {
+    flex: 1; /* todas del mismo ancho */
+    }
+}

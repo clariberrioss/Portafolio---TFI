@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" >
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <!-- google font -->
+     <!-- Fraunces -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Google+Sans+Flex:opsz,wght@1..144,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Caveat -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Google+Sans+Flex:opsz,wght@1..144,1..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Bootstrap 5.0 - Portafolio</title>
+</head>
+<body>
+    <header>
+        <!-- MENU DE NAVEGACIÓN -->
+        <nav class="navbar navbar-expand-lg navbar-dark ">
+            <div class="container">
+                <a class="navbar-brand" href="#">Clara Berrios</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Portafolio</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#">Sobre mí</a>
+                        </li>
+                        <li class="nav-item">
+                        <a class="nav-link" href="#">contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+
+           <!-- SECCION MI NOMBRE -->
+
+        <section class="d-flex flex-column align-items-center p-12">
+            <img src="img/yo.png" alt="foto mia" class="avatar img-fluid">
+            <h1>Clara Berrios</h1>
+            <div class="d-flex align-items-center gap-2 m-2">
+                <div class="line"></div>
+                <i class="fa-solid fa-star light"></i>
+                <div class="line"></div>
+            </div>
+            <p class="subtitulo m-2">Maquetadora Web - Entusiasta - Autodidacta</p>
+        </section>
+
+            <!-- SECCION PORTAFOLIO -->
+
+        <section id="portafolio" class="d-flex flex-column align-items-center p-12 ">
+            <h2 class="mb-3">Portafolio</h2>
+            <div class="d-flex align-items-center gap-2 ">
+                <div class="line"></div>
+                <i class="fa-solid fa-star light" class="i-portafolio"></i>
+                <div class="line"></div>
+            </div>
+
+            <!-- cards containeeerrr -->
+
+            <div class=" container d-flex flex-wrap gap-3 justify-content-center m-5">
+
+                <!-- LEMON PIE -->
+                <div type="button"class="card" style="width: 18rem;" data-bs-toggle="modal" data-bs-target="#LemonDialog">
+                    <img src="img/lemon-pie.jpeg" class="card-img-top" alt="proyecto LemonPie">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Lemon Pie</h5>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal fade" id="LemonDialog" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="exampleModalLabel">Página Lemon Pie</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Primeros pasos en html
+                                </div>
+                                <div class="modal-footer">
+                                    <a href="https://clariberrioss.github.io/Lemon-Pie/" type="button" class="btn btn-primary">Abrir proyecto</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CV BATMANN -->
+
+                <div type="button" class="card" style="width: 18rem;" data-bs-toggle="modal" data-bs-target="#batmanModal">
+                    <img src="img/CVBatman.png" class="card-img-top" alt="proyecto CV batman">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">CV Batman</h5>
+                    </div>
+                </div>
+                <!-- Modal -->
+                <div class="modal fade" id="batmanModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="exampleModalLabel">Página CV Batman</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                Primeros pasos en CSS
+                            </div>
+                            <div class="modal-footer">
+                                
+                                <a href="https://clariberrioss.github.io/Clase-7-batman/" type="button" class="btn btn-primary">Abrir proyecto</a>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+
+                <!-- SUPER HÉROESSS -->
+                <div type="button" class="card" style="width: 18rem;" data-bs-toggle="modal" data-bs-target="#superDialog">
+                    <img src="img/super.png" class="card-img-top" alt="proyecto Supers">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Súpers</h5>
+                    </div>
+                </div>
+
+                <!-- Modal -->
+                    <div class="modal fade" id="superDialog" tabindex="-1" aria-labelledby="superModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="supereModalLabel">Página Súpers</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Primeros pasos con flex box
+                                </div>
+                                <div class="modal-footer">
+                                    
+                                    <a href="https://clariberrioss.github.io/C14S/" type="button" class="btn btn-primary">Abrir proyecto</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <!-- PET SHOOOP -->
+                <div type="button" class="card" style="width: 18rem;" data-bs-toggle="modal" data-bs-target="#petDialog">
+                    <img src="img/petshop.jpeg" class="card-img-top" alt="proyecto Pet Shop">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Pet Shop</h5>
+                    </div>
+                </div>
+
+                <!-- Modal -->
+                    <div class="modal fade" id="petDialog" tabindex="-1" aria-labelledby="petModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="petModalLabel">Página Pet Shop</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Esta página fue de práctica de los contenidos vistos (html, css, flex box, formularios, mobile)
+                                </div>
+                                <div class="modal-footer">
+                                    
+                                    <a href="https://clariberrioss.github.io/practica/" type="button" class="btn btn-primary">Abrir proyecto</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <!-- PIZZERIIAAA -->
+                <div type="button" class="card" style="width: 18rem;" data-bs-toggle="modal" data-bs-target="#pizzaDialog">
+                    <img src="img/piza.jpeg" class="card-img-top" alt="proyecto Pizza">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Pizzería</h5>
+                    </div>
+                </div>
+
+                <!-- Modal -->
+                    <div class="modal fade" id="pizzaDialog" tabindex="-1" aria-labelledby="pizzaModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="pizzaModalLabel">Página Pizzeria</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Primeros pasos usando Flex Box
+                                </div>
+                                <div class="modal-footer">
+                                    
+                                    <a href="https://clariberrioss.github.io/TP-C11S/" type="button" class="btn btn-primary">Abrir proyecto</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                <!-- GAME SHOPPPP -->
+                <div type="button" class="card" style="width: 18rem;" data-bs-toggle="modal" data-bs-target="#gameDialog">
+                    <img src="img/gameshop.jpeg" class="card-img-top" alt="proyecto Game Shop">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Game Shop</h5>
+                    </div>
+                </div>
+
+                <!-- Modal -->
+                    <div class="modal fade" id="gameDialog" tabindex="-1" aria-labelledby="gameModalLabel" aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h5 class="modal-title" id="gameModalLabel">Página Game Shop</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    Implemento por primera vez el menú hamburguesa 
+                                </div>
+                                <div class="modal-footer">
+                                    
+                                    <a href="https://clariberrioss.github.io/menu-hamb/" type="button" class="btn btn-primary">Abrir proyecto</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+            </div>
+        </section>
+
+        <!-- SOOBREE MIIII -->
+
+        <section id="sobre-mi" class=" d-flex flex-column align-items-center p-12">
+            <div class=" text-center ">
+                <h2>Sobre mi</h2>
+                <div class="d-flex justify-content-center align-items-center gap-3 m-3">
+                    <div class="line"></div>
+                    <i class="fa-solid fa-star light"></i>
+                    <div class="line"></div>
+                </div>
+            </div>
+            <!-- dos columnas de parrafos -->
+            <div class=" container row text-star mb-6">
+                <p class="col-lg-6">
+                    Empecé a programar en la carrera que estoy cursando, donde descubrí el desarrollo web. 
+                </p>
+                <p class="col-lg-6">
+                    Me gusta comenzar cada proyecto desde una idea, explorando posibilidades y definiendo los primeros bocetos en papel.
+                </p>
+            </div>
+            <a href="./img/CV_Clara_Berrios.pdf" type="button" class="btn btn-outline-light" download>
+                <i class="fa-solid fa-download"></i>
+                Decargar CV
+            </a>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="d-flex  flex-column align-items-center p-12 ">
+            <h2 class="mb-3">CONTACTAME</h2>
+            <div class="container d-flex justify-content-center align-items-center gap-3 p-3 ">
+                <!-- iconito -->
+                <div class="line"></div>
+                    <i class="fa-solid fa-star light" class="i-portafolio"></i>
+                <div class="line"></div>
+            </div>
+                <!-- form contacto -->
+                <div class="form-card row justify-content-center">
+                    <form class="text-star">
+                        <!-- nombre -->
+                        <div class="mb-3">
+                            <label for="nombreCompleto" class="form-label">Nombre Completo</label>
+                            <input type="nombre" class="form-control" id="nombreCompleto" aria-describedby="nombreHelp">
+                            
+                        </div>
+                        <!-- email -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email">
+                            <div id="emailHelp" class="form-text">Nunca compartiremos tu correo electrónico con nadie más.</div>
+                        </div>
+                        <!-- numero -->
+                        <div class="mb-3">
+                            <label for="numero" class="form-label">Número de teléfono</label>
+                            <input type="numero" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <!-- mensaje -->
+                       <div class="form-floating">
+                            <div><label for="mensaje" class="form-label">Mensaje</label></div>
+                            <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea"></textarea>
+                        </div>
+                        <!-- check -->
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                        <button type="submit" class="enviar btn btn-danger">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCION SKILLS -->
+         <section id="skills" class="d-flex  flex-column align-items-center p-12">
+            <h2>Skills</h2>
+            <div class="container d-flex justify-content-center align-items-center gap-3 p-3 ">
+                <!-- iconito -->
+                <div class="line"></div>
+                    <i class="fa-solid fa-star light" class="i-portafolio"></i>
+                <div class="line"></div>
+            </div>
+            <!-- cards -->
+             <!-- html -->
+            <div class="card-skill d-flex gap-3  ">
+                <div class="card skill-card " style="max-width: 18rem;">
+                    <div class="card-header bg-transparent ">HTML</div>
+                    <div class="card-body">
+                        <p class="card-text">Usado para el etiquetado de la página.</p>
+                    </div>
+                    <div class="card-footer bg-transparent ">Cuerpo de la página</div>
+                </div>
+                <!-- css -->
+                <div class="card skill-card  " style="max-width: 18rem;">
+                    <div class="card-header  ">CSS</div>
+                    <div class="card-body ">
+                        <p class="card-text">Usado para darle estilo y color a la página</p>
+                    </div>
+                    <div class="card-footer bg-transparent ">Aspecto de la página</div>
+                </div>
+                <!-- bootstrap -->
+                <div class="card skill-card " style="max-width: 18rem;">
+                    <div class="card-header ">Bootstrap</div>
+                    <div class="card-body ">
+                        <p class="card-text">Framework que uso para armar layouts responsive más rápido.</p>
+                    </div>
+                    <div class="card-footer bg-transparent ">Estructura adaptable</div>
+                </div>
+                <!-- git -->
+                <div class="card skill-card " style="max-width: 18rem;">
+                    <div class="card-header bg-transparent ">Git</div>
+                    <div class="card-body ">
+                        <p class="card-text">Sistema de control de versiones para guardar y seguir los cambios del código</p>
+                    </div>
+                    <div class="card-footer bg-transparent ">Control de versiones</div>
+                </div>
+            </div>
+         </section>
+
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="row justify-content-center text-center py-5">
+                <div class="col-lg-4 gap-3 ">
+                    <h3>MI LUGAR</h3>
+                    <p>Calle N</p>
+                    <p>Ciudad, Estado CP</p>
+                </div>
+                <div class="col-lg-4 d-flex flex-column gap-4">
+                    <h3>SIGAMOS CONECTADOS</h3>
+                    <!-- sigamos contactandonos - iconos -->
+                    <div class="gap-6">
+                        <a class="rounded-circle border-light" href="#"><i class="fa-brands fa-facebook-f fs-3"></i></a> <!--facebook-->
+                        <a class="rounded-circle" href="#"><i class="fa-brands fa-instagram fs-3"></i></a> <!--instagram-->
+                        <a class="rounded-circle" href="#"><i class="fa-brands fa-linkedin-in fs-3"></i></a> <!--linkedin-->
+                        <a class="rounded-circle" href="#"><i class="fa-brands fa-github fs-3"></i></a> <!--github-->
+
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h3>SOBRE MÍ</h3>
+                    <p>Soy una persona creativa con ganas de aprender. Tengo conocimientos de HTML, CSS y Bootstrap.</p>
+                </div>
+            </div>
+
+        </div>
+    </footer> 
+
+
+
+
+
+
+    <script src="./js/index.js"></script>
+</body>
+</html>
